@@ -85,3 +85,9 @@ numeri_dispari.append(5)
 numeri = numeri_pari + numeri_dispari
 
 print (numeri)
+
+#Input dell'utente con numeri senza virgola
+variabile = int(input())
+
+#Input dell'utente con numeri con la virgola
+variabile2= float(input())
