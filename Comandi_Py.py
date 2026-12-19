@@ -91,3 +91,13 @@ variabile = int(input())
 
 #Input dell'utente con numeri con la virgola
 variabile2= float(input())
+
+#Creare un loop: Per creare un programma che va avanti finché non accade qualcosa (in questo caso finche il numero non arriva a 5) useremo while True:
+
+while True:
+    print(i)
+    i = i + 1
+#break serve per dire al programma che quando quella azione accade deve fermarsi
+    if i == 5:
+        break
+
